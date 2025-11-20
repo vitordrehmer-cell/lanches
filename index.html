@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Madrugadão Lanches</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <header class="topbar">
+        <h1 class="logo">Madrugadão Lanches</h1>
+        <button id="cart-btn" class="cart-btn">🛒</button>
+    </header>
+
+    <nav class="menu">
+        <button data-page="inicio" class="tab active">Início</button>
+        <button data-page="lanches" class="tab">Lanches</button>
+        <button data-page="bebidas" class="tab">Bebidas</button>
+        <button data-page="contato" class="tab">Contato</button>
+        <button data-page="local" class="tab">Local</button>
+    </nav>
+
+    <main>
+        <section id="inicio" class="page active">
+            <h2>Bem-vindo ao Madrugadão Lanches</h2>
+            <p>O melhor da madrugada!</p>
+        </section>
+
+        <section id="lanches" class="page">
+            <h2>Lanches</h2>
+            <div id="lanches-list" class="grid"></div>
+        </section>
+
+        <section id="bebidas" class="page">
+            <h2>Bebidas</h2>
+            <div id="bebidas-list" class="grid"></div>
+        </section>
+
+        <section id="contato" class="page">
+            <h2>Contato</h2>
+            <p>WhatsApp: (00) 00000-0000</p>
+        </section>
+
+        <section id="local" class="page">
+            <h2>Local</h2>
+            <p>Rua Rui Barbosa, 2691 — Santa Tereza do Oeste</p>
+        </section>
+    </main>
+
+    <aside id="carrinho" class="carrinho hidden">
+        <h3>Seu Carrinho</h3>
+        <div id="cart-items"></div>
+        <div class="cart-footer">
+            <strong>Total: R$ <span id="cart-total">0,00</span></strong>
+            <button id="close-cart" class="close-cart">Fechar</button>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>

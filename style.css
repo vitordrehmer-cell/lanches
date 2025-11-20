@@ -1,0 +1,146 @@
+body {
+    margin: 0;
+    background: #0b0b0b;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.topbar {
+    background: #111;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.cart-btn {
+    background: #222;
+    border: none;
+    padding: 10px 12px;
+    border-radius: 10px;
+    color: white;
+    font-size: 22px;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-around;
+    background: #141414;
+    padding: 10px 0;
+    border-bottom: 1px solid #222;
+}
+
+.tab {
+    background: none;
+    border: none;
+    color: #bbb;
+    font-size: 15px;
+}
+
+.tab.active {
+    color: white;
+    font-weight: bold;
+}
+
+.page {
+    display: none;
+    padding: 20px;
+}
+
+.page.active {
+    display: block;
+    animation: fade .3s ease;
+}
+
+@keyframes fade {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+/* Produtos */
+.grid {
+    display: grid;
+    gap: 20px;
+}
+
+.card {
+    background: #161616;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #222;
+    animation: zoom .2s ease;
+}
+
+@keyframes zoom {
+    from {transform: scale(.95);}
+    to {transform: scale(1);}
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin: 10px 0 5px;
+}
+
+.price {
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #f5b642;
+}
+
+.btns {
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    flex: 1;
+    background: #222;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+}
+
+/* CARRINHO */
+.carrinho {
+    position: fixed;
+    right: 0;
+    top: 0;
+    width: 80%;
+    height: 100%;
+    background: #111;
+    border-left: 2px solid #333;
+    padding: 20px;
+    transform: translateX(100%);
+    transition: .3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.carrinho.show {
+    transform: translateX(0);
+}
+
+.cart-footer {
+    margin-top: auto;
+    padding-top: 20px;
+}
+
+.close-cart {
+    width: 100%;
+    background: #b32626;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    margin-top: 10px;
+}
